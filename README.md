@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey there, I'm ElisabetWagle7459 ✌️
 
-<!--
-**ElisabetWagle7459/ElisabetWagle7459** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer. Building one commit at a time.
 
-Here are some ideas to get you started:
+I'm a backend engineer. Weekend hacker. Writing from Vienna Austria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 🔭 Currently building a side project that keeps growing
+- 🎯 Interested in debugging and self-hosting
+- 💬 Ask me about developer tooling
+
+## Random fact
+
+- ⚡ I debug better after coffee.
+
+## Tech I use
+
+- Zig, SQL, HTML & CSS, Swift & iOS, C & Linux
+
+_Happy coding!_
